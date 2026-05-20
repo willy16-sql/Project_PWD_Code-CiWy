@@ -6,6 +6,7 @@ if (!isset($_SESSION['admin_login'])) {
 }
 include 'koneksi.php';
 
+
 // Ambil semua data member
 $result = $koneksi->query("SELECT id, username, password, streak, last_streak_date FROM member ORDER BY id ASC");
 ?>

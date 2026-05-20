@@ -12,6 +12,7 @@ include 'streak_functions.php';
 //manggil fungsi untuk update streak harian user yang tersimpan di sesi
 updateUserStreak($_SESSION['user_id'], $koneksi);
 
+
 ?>
 <!DOCTYPE html>
 <html lang="id">

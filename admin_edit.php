@@ -6,6 +6,7 @@ if (!isset($_SESSION['admin_login'])) {
 }
 include 'koneksi.php';
 
+
 $id = $_GET['id'] ?? 0;
 $stmt = $koneksi->prepare("SELECT id, username, streak, last_streak_date FROM member WHERE id = ?");
 $stmt->bind_param("i", $id);

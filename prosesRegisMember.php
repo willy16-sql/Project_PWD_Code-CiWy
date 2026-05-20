@@ -50,3 +50,4 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     header("Location: halaman_regis.php");
     exit;
 }
+

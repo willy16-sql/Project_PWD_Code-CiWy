@@ -6,6 +6,7 @@ if (!isset($_SESSION['member_login'])) {
     exit;
 }
 
+
 include 'koneksi.php';
 include 'streak_functions.php';
 //manggil fungsi untuk update streak harian user yang tersimpan di sesi

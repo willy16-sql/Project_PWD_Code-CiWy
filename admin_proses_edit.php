@@ -17,6 +17,7 @@ if (empty($username)) {
     exit;
 }
 
+
 if (!empty($password)) {
     // Update password (hash baru)
     $hashed = password_hash($password, PASSWORD_DEFAULT);

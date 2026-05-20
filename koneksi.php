@@ -23,3 +23,4 @@ parameter koneksi: hostname, username, password, database, port
 hasilnya disimpan di variabel $koneksi
 cek apakah koneksi berhasil, kalo gagal tampilkan pesan error dan hentikan script
 set charset ke utf8 agar aman untuk karakter khusus -->
+
